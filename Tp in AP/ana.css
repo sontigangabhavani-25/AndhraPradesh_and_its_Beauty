@@ -140,9 +140,15 @@ h1::after {
     transform: translateX(-3px);
 }
 
-/* TABLET RESPONSIVE */
+/* TABLET RESPONSIVE - 2 CARDS PER ROW */
 
-@media (max-width: 768px) {
+@media (min-width: 577px) and (max-width: 991px) {
+
+    .cont .row > [class*="col-"] {
+        width: 50% !important;
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+    }
 
     h1 {
         font-size: 30px;
@@ -166,11 +172,9 @@ h1::after {
     }
 }
 
-/* MOBILE RESPONSIVE */
+/* MOBILE RESPONSIVE - 1 CARD PER ROW */
 
 @media (max-width: 576px) {
-
-    /* ONE FULL-WIDTH CARD PER ROW */
 
     .cont .row > [class*="col-"] {
         width: 100% !important;
