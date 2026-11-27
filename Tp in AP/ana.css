@@ -1,4 +1,12 @@
 
+/* =========================================
+   AP EXPLORER - COMMON DISTRICT PAGE DESIGN
+   SAME CSS FOR ALL 26 DISTRICTS
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap');
+
+/* GLOBAL */
 
 * {
     margin: 0;
@@ -132,7 +140,7 @@ h1::after {
     transform: translateX(-3px);
 }
 
-/* RESPONSIVE DESIGN */
+/* TABLET RESPONSIVE */
 
 @media (max-width: 768px) {
 
@@ -158,18 +166,32 @@ h1::after {
     }
 }
 
-@media (max-width: 480px) {
+/* MOBILE RESPONSIVE */
 
-    h1 {
-        font-size: 25px;
+@media (max-width: 576px) {
+
+    /* ONE FULL-WIDTH CARD PER ROW */
+
+    .cont .row > [class*="col-"] {
+        width: 100% !important;
+        flex: 0 0 100% !important;
+        max-width: 100% !important;
     }
 
-    .image {
-        height: 210px;
+    .cont {
+        padding: 10px;
+    }
+
+    .card {
+        padding: 12px;
     }
 
     .card h3 {
         font-size: 1rem;
+    }
+
+    .image {
+        height: 210px;
     }
 
     .link,
