@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vijayawada City | AP Explorer</title>
+    <link rel="stylesheet" href="place_details.css">
+
+    <style>
+        :root {
+            --forest: #5b1734;
+            --leaf: #9a315b;
+            --sage: #f1d9df;
+            --cream: #fff8f2;
+            --brown: #a66b32;
+            --gold: #e3b85c;
+            --white: #ffffff;
+        }
+
+        body { background: #fff8f2; color: #34302c; }
+
+        .hero {
+            background:
+            linear-gradient(rgba(35,10,25,.48),rgba(35,10,25,.68)),
+            url("https://commons.wikimedia.org/wiki/Special:FilePath/Vijayawada%20aerialview.JPG")
+            center/cover no-repeat;
+        }
+
+        .travel-section, .map-section { background: #f1d9df; }
+        .info-card { border-left-color: #9a315b; }
+        .nearby-card { border-left-color: #e3b85c; }
+        .section-heading h2, .about-text h3, .gallery-item p {
+            color: #5b1734;
+        }
+        .section-heading span { color: #a66b32; }
+        .hero-tag, .hero-button { background: #e3b85c; color: #5b1734; }
+        .map-button { background: #5b1734; }
+        .map-button:hover { background: #9a315b; }
+        .footer { background: #5b1734; }
+        .about-image { border: 4px solid #f1d9df; }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="prodemo.html" class="logo">AP EXPLORER</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#travel">Travel Guide</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#map">Map</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-tag">The Gateway to Andhra Pradesh</span>
+            <h1>Discover Vijayawada City</h1>
+            <p>
+                Experience the vibrant city on the banks of the
+                Krishna River, known for its riverfront, temples,
+                heritage and lively city life.
+            </p>
+            <a href="#about" class="hero-button">Explore Vijayawada</a>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="section-heading">
+            <span>Discover the city</span>
+            <h2>About Vijayawada</h2>
+            <p>A beautiful city on the banks of the Krishna River</p>
+        </div>
+
+        <div class="about-container">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/River%20Krishna%20View%20at%20Vijayawada%20City.jpg"
+                alt="Krishna River Vijayawada"
+                class="about-image"
+                loading="lazy"
+            >
+
+            <div class="about-text">
+                <h3>The Spirit of Vijayawada</h3>
+
+                <p>
+                    Vijayawada is a major city in Andhra Pradesh,
+                    situated beside the Krishna River. It is an
+                    important centre for culture, commerce,
+                    transportation and pilgrimage.
+                </p>
+
+                <p>
+                    The city is famous for Kanaka Durga Temple
+                    situated on Indrakeeladri Hill. It also offers
+                    beautiful river views, historical landmarks
+                    and cultural attractions.
+                </p>
+
+                <p>
+                    Visitors can explore Gandhi Hill, Prakasam
+                    Barrage, Bhavani Island and Bapu Museum.
+                    Vijayawada is an excellent destination for
+                    experiencing the culture and heritage of
+                    Andhra Pradesh.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section travel-section" id="travel">
+        <div class="section-heading">
+            <span>Plan your journey</span>
+            <h2>Travel Guide</h2>
+            <p>Everything you need to know before visiting Vijayawada</p>
+        </div>
+
+        <div class="travel-grid">
+
+            <div class="info-card">
+                <div class="info-icon">📍</div>
+                <h3>Location</h3>
+                <p>Vijayawada City, NTR District, Andhra Pradesh, India.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🌤️</div>
+                <h3>Best Time to Visit</h3>
+                <p>
+                    October to February is generally comfortable
+                    for sightseeing. Summers can be hot, so plan
+                    outdoor visits accordingly.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🚆</div>
+                <h3>Nearest Railway Station</h3>
+                <p>
+                    Vijayawada Junction (BZA), one of the major
+                    railway stations in Andhra Pradesh.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🚌</div>
+                <h3>How to Reach</h3>
+                <ul>
+                    <li>By Train: Vijayawada Junction connects major cities.</li>
+                    <li>By Road: Regular buses and private vehicles are available.</li>
+                    <li>By Air: Vijayawada International Airport at Gannavaram.</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🕒</div>
+                <h3>Visiting Timings</h3>
+                <p>
+                    Vijayawada is a city rather than a single
+                    ticketed attraction. Individual temples,
+                    museums and parks have separate timings.
+                    Check before visiting.
+                </p>
+            </div>
+
+            <div class="info-card nearby-card">
+                <div class="info-icon">🌟</div>
+                <h3>Nearby Attractions</h3>
+                <ul>
+                    <li>Kanaka Durga Temple</li>
+                    <li>Prakasam Barrage</li>
+                    <li>Gandhi Hill</li>
+                    <li>Bhavani Island</li>
+                    <li>Moghalrajpuram Caves</li>
+                    <li>Bapu Museum</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+        <div class="section-heading">
+            <span>Explore through pictures</span>
+            <h2>Vijayawada Photo Gallery</h2>
+            <p>Beautiful city and Krishna River views</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/Vijayawada%20aerialview.JPG"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Vijayawada%20aerialview.JPG"
+                    alt="Aerial view of Vijayawada"
+                    loading="lazy">
+                <p>Vijayawada City View</p>
+            </a>
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/Krishna%20river%20at%20Vijayawada.jpg"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Krishna%20river%20at%20Vijayawada.jpg"
+                    alt="Krishna River Vijayawada"
+                    loading="lazy">
+                <p>Krishna River</p>
+            </a>
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/River%20Krishna%20View%20at%20Vijayawada%20City.jpg"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/River%20Krishna%20View%20at%20Vijayawada%20City.jpg"
+                    alt="River Krishna city landscape"
+                    loading="lazy">
+                <p>Riverfront Landscape</p>
+            </a>
+
+        </div>
+
+        <p style="margin-top:20px;font-size:.9rem;">
+            Image Sources:
+            <a href="https://commons.wikimedia.org/wiki/Category:Vijayawada"
+               target="_blank" rel="noopener noreferrer">
+                Wikimedia Commons – Vijayawada
+            </a>.
+            Retain photographer credits and applicable licences.
+        </p>
+    </section>
+
+    <section class="section map-section" id="map">
+        <div class="section-heading">
+            <span>Find your destination</span>
+            <h2>Map and Navigation</h2>
+            <p>Explore Vijayawada and plan your journey.</p>
+        </div>
+
+        <div class="map-container">
+            <iframe
+                src="https://maps.google.com/maps?q=Vijayawada%2C%20Andhra%20Pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map showing Vijayawada">
+            </iframe>
+        </div>
+
+        <div style="text-align:center;">
+            <a href="https://www.google.com/maps/search/?api=1&query=Vijayawada+Andhra+Pradesh"
+               target="_blank" rel="noopener noreferrer"
+               class="map-button">
+                Open in Google Maps ↗
+            </a>
+        </div>
+    </section>
+
+    <a href="ntr.html" class="back-link">
+        ← Back to N.T.R District
+    </a>
+
+    <footer class="footer">
+        <p>Explore Andhra Pradesh | Discover Nature, Culture and Heritage</p>
+        <p>© 2026 AP Explorer</p>
+    </footer>
+
+</body>
+</html>

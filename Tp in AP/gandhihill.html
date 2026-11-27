@@ -1,0 +1,271 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gandhi Hill | AP Explorer</title>
+    <link rel="stylesheet" href="place_details.css">
+
+    <style>
+        :root {
+            --forest: #743b16;
+            --leaf: #b66a2c;
+            --sage: #f5e5cf;
+            --cream: #fff9ef;
+            --brown: #9b5425;
+            --gold: #e4b64e;
+            --white: #ffffff;
+        }
+
+        body { background: #fff9ef; color: #403329; }
+
+        .hero {
+            background:
+            linear-gradient(rgba(40,20,5,.45),rgba(40,20,5,.7)),
+            url("https://commons.wikimedia.org/wiki/Special:FilePath/Gandhi%20Hill%20%285%29.jpg")
+            center/cover no-repeat;
+        }
+
+        .travel-section, .map-section { background: #f5e5cf; }
+        .info-card { border-left-color: #b66a2c; }
+        .nearby-card { border-left-color: #e4b64e; }
+
+        .section-heading h2,
+        .about-text h3,
+        .gallery-item p { color: #743b16; }
+
+        .section-heading span { color: #9b5425; }
+        .hero-tag, .hero-button { background: #e4b64e; color: #743b16; }
+        .map-button { background: #743b16; }
+        .map-button:hover { background: #b66a2c; }
+        .footer { background: #743b16; }
+        .about-image { border: 4px solid #f5e5cf; }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="prodemo.html" class="logo">AP EXPLORER</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#travel">Travel Guide</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#map">Map</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-tag">A Landmark of Peace</span>
+            <h1>Welcome to Gandhi Hill</h1>
+            <p>
+                Explore the Gandhi Memorial, its seven stupas
+                and panoramic views over Vijayawada.
+                Discover a place dedicated to peace and remembrance.
+            </p>
+            <a href="#about" class="hero-button">Explore Gandhi Hill</a>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="section-heading">
+            <span>History and heritage</span>
+            <h2>About Gandhi Hill</h2>
+            <p>A historic memorial dedicated to Mahatma Gandhi</p>
+        </div>
+
+        <div class="about-container">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Gandhi%20hill%20vijayawada.jpg"
+                alt="Gandhi Hill Vijayawada"
+                class="about-image"
+                loading="lazy">
+
+            <div class="about-text">
+                <h3>The Legacy of Gandhi Hill</h3>
+
+                <p>
+                    Gandhi Hill is a prominent hilltop memorial
+                    located in Vijayawada, Andhra Pradesh.
+                    It is dedicated to Mahatma Gandhi and
+                    represents his ideals of peace, truth
+                    and non-violence.
+                </p>
+
+                <p>
+                    The memorial is known for its seven stupas,
+                    including a 52-foot-high stupa unveiled on
+                    6 October 1968 by Dr. Zakir Husain,
+                    the then President of India.
+                </p>
+
+                <p>
+                    The hill has also been associated with
+                    a memorial library, planetarium and
+                    toy-train attraction. Visitors can enjoy
+                    elevated views of Vijayawada and its
+                    surrounding landscape.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section travel-section" id="travel">
+        <div class="section-heading">
+            <span>Plan your visit</span>
+            <h2>Travel Guide</h2>
+            <p>Useful information for exploring Gandhi Hill</p>
+        </div>
+
+        <div class="travel-grid">
+
+            <div class="info-card">
+                <div class="info-icon">📍</div>
+                <h3>Location</h3>
+                <p>Gandhi Hill, Vijayawada, NTR District, Andhra Pradesh, India.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🌤️</div>
+                <h3>Best Time to Visit</h3>
+                <p>
+                    October to February is generally pleasant
+                    for visiting the hill. Early morning and
+                    late afternoon are suitable for outdoor
+                    sightseeing.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🚆</div>
+                <h3>Nearest Railway Station</h3>
+                <p>
+                    Vijayawada Junction (BZA). The hill is
+                    close to the railway station area.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🚌</div>
+                <h3>How to Reach</h3>
+                <ul>
+                    <li>By Train: Reach Vijayawada Junction.</li>
+                    <li>By Road: Local buses, taxis and auto-rickshaws are available.</li>
+                    <li>By Air: Reach Vijayawada Airport at Gannavaram and continue by road.</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🕒</div>
+                <h3>Visiting Timings</h3>
+                <p>
+                    Opening hours and availability of the
+                    planetarium, toy train and other facilities
+                    may vary. Confirm locally before visiting.
+                </p>
+            </div>
+
+            <div class="info-card nearby-card">
+                <div class="info-icon">🌟</div>
+                <h3>Nearby Attractions</h3>
+                <ul>
+                    <li>Vijayawada Railway Station</li>
+                    <li>Prakasam Barrage</li>
+                    <li>Kanaka Durga Temple</li>
+                    <li>Bapu Museum</li>
+                    <li>Moghalrajpuram Caves</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+        <div class="section-heading">
+            <span>Explore through pictures</span>
+            <h2>Gandhi Hill Photo Gallery</h2>
+            <p>Memorial structures and beautiful hilltop views</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/Gandhi%20Hill%20%285%29.jpg"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Gandhi%20Hill%20%285%29.jpg"
+                    alt="Gandhi Hill Memorial"
+                    loading="lazy">
+                <p>Gandhi Memorial</p>
+            </a>
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/Gandhi%20Hill%20%283%29.jpg"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Gandhi%20Hill%20%283%29.jpg"
+                    alt="Gandhi Hill Stupa"
+                    loading="lazy">
+                <p>Memorial Stupa</p>
+            </a>
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/Vijayawada%20from%20Gandhi%20Hill.jpg"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Vijayawada%20from%20Gandhi%20Hill.jpg"
+                    alt="Vijayawada viewed from Gandhi Hill"
+                    loading="lazy">
+                <p>Vijayawada Viewpoint</p>
+            </a>
+
+        </div>
+
+        <p style="margin-top:20px;font-size:.9rem;">
+            Image Sources:
+            <a href="https://commons.wikimedia.org/wiki/Category:Gandhi_Hill"
+               target="_blank" rel="noopener noreferrer">
+                Wikimedia Commons – Gandhi Hill
+            </a>.
+            Retain photographer credits and applicable licences.
+        </p>
+    </section>
+
+    <section class="section map-section" id="map">
+        <div class="section-heading">
+            <span>Find your destination</span>
+            <h2>Map and Navigation</h2>
+            <p>Locate Gandhi Hill and plan your visit.</p>
+        </div>
+
+        <div class="map-container">
+            <iframe
+                src="https://maps.google.com/maps?q=Gandhi%20Hill%2C%20Vijayawada&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map showing Gandhi Hill">
+            </iframe>
+        </div>
+
+        <div style="text-align:center;">
+            <a href="https://www.google.com/maps/search/?api=1&query=Gandhi+Hill+Vijayawada"
+               target="_blank" rel="noopener noreferrer"
+               class="map-button">
+                Open in Google Maps ↗
+            </a>
+        </div>
+    </section>
+
+    <a href="ntr.html" class="back-link">
+        ← Back to N.T.R District
+    </a>
+
+    <footer class="footer">
+        <p>Explore Andhra Pradesh | Discover Nature, Culture and Heritage</p>
+        <p>© 2026 AP Explorer</p>
+    </footer>
+
+</body>
+</html>

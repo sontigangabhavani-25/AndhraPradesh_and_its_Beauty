@@ -1,0 +1,569 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mogalarajapuram Caves | AP Explorer</title>
+
+<link rel="stylesheet" href="place_details.css">
+
+<style>
+/* PAGE THEME - ANCIENT STONE HERITAGE */
+
+:root {
+    --forest: #493c32;
+    --leaf: #82664d;
+    --sage: #e9dfd2;
+    --cream: #f8f4ed;
+    --brown: #a66b3f;
+    --gold: #c99a50;
+}
+
+body {
+    background: var(--cream);
+    color: #3d332b;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background: #403329;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 520px;
+    background-image:
+        linear-gradient(rgba(25,18,13,0.45), rgba(25,18,13,0.65)),
+        url("https://commons.wikimedia.org/wiki/Special:FilePath/A%20diagonal%20view%20of%20Moghalrajpuram%20caves.jpg?width=1800");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-content {
+    color: white;
+}
+
+.hero-tag {
+    background: #c99a50;
+    color: #302419;
+}
+
+.hero-button {
+    background: #c99a50;
+    color: #302419;
+}
+
+/* ABOUT */
+
+.section {
+    background: var(--cream);
+}
+
+.section-heading span {
+    color: #a66b3f;
+}
+
+.section-heading h2 {
+    color: #493c32;
+}
+
+.about-container {
+    align-items: center;
+}
+
+.about-image {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(55,35,20,0.18);
+}
+
+.about-text h3 {
+    color: #634833;
+}
+
+/* TRAVEL GUIDE */
+
+.travel-section,
+.map-section {
+    background: #e9dfd2;
+}
+
+.info-card {
+    background: #fffdfa;
+    border-left: 4px solid #82664d;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(55,35,20,0.09);
+}
+
+.info-card h3 {
+    color: #493c32;
+}
+
+.info-icon {
+    color: #a66b3f;
+}
+
+/* GALLERY */
+
+.gallery-section {
+    background: #f8f4ed;
+}
+
+.gallery-grid {
+    gap: 22px;
+}
+
+.gallery-item {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(55,35,20,0.13);
+    text-decoration: none;
+    color: #493c32;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.04);
+}
+
+/* MAP */
+
+.map-section {
+    background: #e9dfd2;
+}
+
+.map-container {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 5px 18px rgba(55,35,20,0.12);
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 420px;
+    border: 0;
+    display: block;
+}
+
+.map-button {
+    background: #493c32;
+    color: white;
+    border-radius: 30px;
+}
+
+/* FOOTER */
+
+.back-link {
+    color: #634833;
+}
+
+.footer {
+    background: #403329;
+    color: white;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+    .hero {
+        min-height: 400px;
+        background-position: center;
+    }
+
+    .gallery-item img {
+        height: 200px;
+    }
+
+    .map-container iframe {
+        height: 320px;
+    }
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+    <a href="prodemo.html" class="logo">AP EXPLORER</a>
+
+    <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#travel">Travel Guide</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#map">Map</a></li>
+    </ul>
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">Discover Andhra Pradesh</span>
+
+        <h1>Welcome to Mogalarajapuram Caves</h1>
+
+        <p>
+            Explore ancient rock-cut architecture,
+            historical sculptures and the heritage of Vijayawada.
+        </p>
+
+        <a href="#about" class="hero-button">Explore Caves</a>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT SECTION -->
+
+<section class="section" id="about">
+
+    <div class="section-heading">
+
+        <span>DISCOVER THE HERITAGE</span>
+
+        <h2>About Mogalarajapuram Caves</h2>
+
+        <p>An archaeological treasure in Vijayawada</p>
+
+    </div>
+
+
+    <div class="about-container">
+
+        <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20front%20view%20of%20Moghalrajpuram%20caves.jpg?width=1200"
+            alt="Front view of Mogalarajapuram Caves"
+            class="about-image"
+            loading="lazy"
+        >
+
+        <div class="about-text">
+
+            <h3>A Glimpse into Ancient History</h3>
+
+            <p>
+                Mogalarajapuram Caves are ancient rock-cut
+                sanctuaries situated in Vijayawada,
+                Andhra Pradesh. They are believed to date
+                back to around the 5th century AD.
+            </p>
+
+            <p>
+                These caves are important examples of early
+                rock-cut architecture and reflect the artistic
+                and religious traditions of ancient India.
+            </p>
+
+            <p>
+                The caves contain sculptures of Lord Nataraja,
+                Lord Vinayaka and Ardhanariswara.
+                The Ardhanariswara sculpture is considered
+                particularly significant.
+            </p>
+
+            <p>
+                The site consists of five rock-cut sanctuaries,
+                of which one is comparatively well preserved.
+                It is an important destination for visitors
+                interested in archaeology, ancient art
+                and Indian heritage.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- TRAVEL GUIDE -->
+
+<section class="section travel-section" id="travel">
+
+    <div class="section-heading">
+
+        <span>PLAN YOUR JOURNEY</span>
+
+        <h2>Travel Guide</h2>
+
+        <p>Everything you need to know before visiting the caves</p>
+
+    </div>
+
+
+    <div class="travel-grid">
+
+
+        <div class="info-card">
+
+            <div class="info-icon">📍</div>
+
+            <h3>Location</h3>
+
+            <p>
+                Moghalrajpuram, Vijayawada,
+                NTR District, Andhra Pradesh.
+            </p>
+
+        </div>
+
+
+        <div class="info-card">
+
+            <div class="info-icon">🌤️</div>
+
+            <h3>Best Time to Visit</h3>
+
+            <p>
+                October to March is generally suitable
+                for sightseeing and exploring the caves.
+            </p>
+
+        </div>
+
+
+        <div class="info-card">
+
+            <div class="info-icon">🚆</div>
+
+            <h3>Nearest Railway Station</h3>
+
+            <p>
+                Vijayawada Railway Junction.
+            </p>
+
+        </div>
+
+
+        <div class="info-card">
+
+            <div class="info-icon">🚌</div>
+
+            <h3>How to Reach</h3>
+
+            <ul>
+                <li>By Train: Reach Vijayawada Railway Junction.</li>
+                <li>By Road: Local buses, taxis and auto-rickshaws are available.</li>
+            </ul>
+
+        </div>
+
+
+        <div class="info-card">
+
+            <div class="info-icon">🕒</div>
+
+            <h3>Visiting Timings</h3>
+
+            <p>
+                Confirm current visiting timings and
+                access conditions locally before visiting.
+            </p>
+
+        </div>
+
+
+        <div class="info-card nearby-card">
+
+            <div class="info-icon">🏛️</div>
+
+            <h3>Nearby Attractions</h3>
+
+            <ul>
+                <li>Kanaka Durga Temple</li>
+                <li>Bhavani Island</li>
+                <li>Prakasam Barrage</li>
+                <li>Gandhi Hill</li>
+                <li>Undavalli Caves</li>
+            </ul>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section class="section gallery-section" id="gallery">
+
+    <div class="section-heading">
+
+        <span>EXPLORE THROUGH PICTURES</span>
+
+        <h2>Mogalarajapuram Caves Gallery</h2>
+
+        <p>Discover the ancient rock-cut structures and sculptures</p>
+
+    </div>
+
+
+    <div class="gallery-grid">
+
+
+        <a
+            class="gallery-item"
+            href="https://commons.wikimedia.org/wiki/Special:FilePath/A%20diagonal%20view%20of%20Moghalrajpuram%20caves.jpg"
+            target="_blank"
+            rel="noopener"
+        >
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20diagonal%20view%20of%20Moghalrajpuram%20caves.jpg?width=900"
+                alt="Diagonal view of Mogalarajapuram Caves"
+                loading="lazy"
+            >
+
+            <p>Ancient Cave Structure</p>
+
+        </a>
+
+
+        <a
+            class="gallery-item"
+            href="https://commons.wikimedia.org/wiki/Special:FilePath/Carving%20at%20Moghalrajpuram%20caves%201.jpg"
+            target="_blank"
+            rel="noopener"
+        >
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Carving%20at%20Moghalrajpuram%20caves%201.jpg?width=900"
+                alt="Stone carving at Mogalarajapuram Caves"
+                loading="lazy"
+            >
+
+            <p>Ancient Stone Carvings</p>
+
+        </a>
+
+
+        <a
+            class="gallery-item"
+            href="https://commons.wikimedia.org/wiki/Special:FilePath/Carving%20at%20Moghalrajpuram%20caves%202.jpg"
+            target="_blank"
+            rel="noopener"
+        >
+
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Carving%20at%20Moghalrajpuram%20caves%202.jpg?width=900"
+                alt="Sculpture carving at Mogalarajapuram Caves"
+                loading="lazy"
+            >
+
+            <p>Historical Sculptures</p>
+
+        </a>
+
+
+    </div>
+
+
+    <p style="margin-top:20px; font-size:13px;">
+
+        Image source:
+
+        <a
+            href="https://commons.wikimedia.org/wiki/Category:Mogal_Raja_Puram_Caves"
+            target="_blank"
+            rel="noopener"
+        >
+            Wikimedia Commons - Mogalarajapuram Caves
+        </a>
+
+    </p>
+
+</section>
+
+
+<!-- MAP SECTION -->
+
+<section class="section map-section" id="map">
+
+    <div class="section-heading">
+
+        <span>FIND YOUR DESTINATION</span>
+
+        <h2>Map and Navigation</h2>
+
+        <p>Locate Mogalarajapuram Caves in Vijayawada</p>
+
+    </div>
+
+
+    <div class="map-container">
+
+        <iframe
+            src="https://www.google.com/maps?q=16.5061,80.6469&z=16&output=embed"
+            loading="lazy"
+            allowfullscreen
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Mogalarajapuram Caves Map"
+        ></iframe>
+
+    </div>
+
+
+    <div style="text-align:center; margin-top:20px;">
+
+        <a
+            href="https://www.google.com/maps/search/?api=1&query=16.5061,80.6469"
+            target="_blank"
+            rel="noopener"
+            class="map-button"
+        >
+            Open Exact Location in Google Maps ↗
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- BACK LINK -->
+
+<a href="krish.html" class="back-link">
+   ← Back to Krishna District
+</a>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <p>
+        Explore Andhra Pradesh | Discover Nature,
+        Culture and Heritage
+    </p>
+
+    <p>© 2026 AP Explorer</p>
+
+</footer>
+
+
+</body>
+</html>

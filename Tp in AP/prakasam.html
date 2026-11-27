@@ -1,0 +1,270 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prakasam Barrage | AP Explorer</title>
+    <link rel="stylesheet" href="place_details.css">
+
+    <style>
+        :root {
+            --forest: #123e68;
+            --leaf: #2879a8;
+            --sage: #dcecf6;
+            --cream: #f5fbff;
+            --brown: #b17b38;
+            --gold: #e4c36c;
+            --white: #ffffff;
+        }
+
+        body { background: #f5fbff; color: #25394b; }
+
+        .hero {
+            background:
+            linear-gradient(rgba(5,25,50,.45),rgba(5,25,50,.7)),
+            url("https://commons.wikimedia.org/wiki/Special:FilePath/A%20view%20of%20Prakasam%20Barrage%20and%20Vijayawada.JPG")
+            center/cover no-repeat;
+        }
+
+        .travel-section, .map-section { background: #dcecf6; }
+        .info-card { border-left-color: #2879a8; }
+        .nearby-card { border-left-color: #e4c36c; }
+
+        .section-heading h2,
+        .about-text h3,
+        .gallery-item p { color: #123e68; }
+
+        .section-heading span { color: #b17b38; }
+        .hero-tag, .hero-button { background: #e4c36c; color: #123e68; }
+        .map-button { background: #123e68; }
+        .map-button:hover { background: #2879a8; }
+        .footer { background: #123e68; }
+        .about-image { border: 4px solid #dcecf6; }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="prodemo.html" class="logo">AP EXPLORER</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#travel">Travel Guide</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#map">Map</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-tag">The Iconic Bridge Across the Krishna</span>
+            <h1>Explore Prakasam Barrage</h1>
+            <p>
+                Enjoy sweeping views of the Krishna River,
+                the magnificent barrage and the scenic
+                riverfront of Vijayawada.
+            </p>
+            <a href="#about" class="hero-button">Explore Prakasam Barrage</a>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="section-heading">
+            <span>Engineering and nature</span>
+            <h2>About Prakasam Barrage</h2>
+            <p>A famous landmark across the Krishna River</p>
+        </div>
+
+        <div class="about-container">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Prakasam%20Barrage%20and%20River%20Krishna%20in%20Vijayawada.jpg"
+                alt="Prakasam Barrage and Krishna River"
+                class="about-image"
+                loading="lazy">
+
+            <div class="about-text">
+                <h3>Engineering Meets Natural Beauty</h3>
+
+                <p>
+                    Prakasam Barrage is a major regulator and
+                    road bridge constructed across the Krishna
+                    River at Vijayawada in Andhra Pradesh.
+                    It is an important landmark of the region.
+                </p>
+
+                <p>
+                    The barrage is approximately 1,223.5 metres
+                    long and helps divert river water for
+                    irrigation, supporting agriculture in
+                    the surrounding areas.
+                </p>
+
+                <p>
+                    Visitors are attracted by the long line
+                    of barrage gates, river backwaters and
+                    beautiful views towards Indrakeeladri Hill.
+                    It is one of the recognisable landmarks
+                    of Vijayawada.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section travel-section" id="travel">
+        <div class="section-heading">
+            <span>Plan your riverfront visit</span>
+            <h2>Travel Guide</h2>
+            <p>Important information before visiting Prakasam Barrage</p>
+        </div>
+
+        <div class="travel-grid">
+
+            <div class="info-card">
+                <div class="info-icon">📍</div>
+                <h3>Location</h3>
+                <p>Prakasam Barrage, Vijayawada, NTR District, Andhra Pradesh, India.</p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🌤️</div>
+                <h3>Best Time to Visit</h3>
+                <p>
+                    October to February is generally comfortable
+                    for outdoor sightseeing. Sunset views can
+                    be attractive, depending on weather and access.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🚆</div>
+                <h3>Nearest Railway Station</h3>
+                <p>
+                    Vijayawada Junction (BZA), a convenient
+                    railway station for reaching the barrage.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🚌</div>
+                <h3>How to Reach</h3>
+                <ul>
+                    <li>By Train: Reach Vijayawada Junction.</li>
+                    <li>By Road: City buses, taxis and auto-rickshaws are available.</li>
+                    <li>By Air: Reach Vijayawada Airport and continue by road.</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🕒</div>
+                <h3>Visiting Timings</h3>
+                <p>
+                    The barrage is an operational river structure
+                    and road crossing, not a conventional
+                    ticketed attraction. Access to viewpoints
+                    may be restricted. Follow local directions.
+                </p>
+            </div>
+
+            <div class="info-card nearby-card">
+                <div class="info-icon">🌊</div>
+                <h3>Nearby Attractions</h3>
+                <ul>
+                    <li>Kanaka Durga Temple</li>
+                    <li>Indrakeeladri Hill</li>
+                    <li>Bhavani Island</li>
+                    <li>Gandhi Hill</li>
+                    <li>Bapu Museum</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+        <div class="section-heading">
+            <span>Explore through pictures</span>
+            <h2>Prakasam Barrage Photo Gallery</h2>
+            <p>Beautiful views of the barrage and Krishna River</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/A%20view%20of%20Prakasam%20Barrage%20and%20Vijayawada.JPG"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/A%20view%20of%20Prakasam%20Barrage%20and%20Vijayawada.JPG"
+                    alt="Panoramic view of Prakasam Barrage"
+                    loading="lazy">
+                <p>Prakasam Barrage</p>
+            </a>
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/Prakasam%20Barrage%20and%20River%20Krishna%20in%20Vijayawada.jpg"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Prakasam%20Barrage%20and%20River%20Krishna%20in%20Vijayawada.jpg"
+                    alt="Barrage and Krishna River"
+                    loading="lazy">
+                <p>Krishna River View</p>
+            </a>
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/Prakasam%20Barrage%20Vijayawada.jpg"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Prakasam%20Barrage%20Vijayawada.jpg"
+                    alt="Prakasam Barrage Vijayawada landscape"
+                    loading="lazy">
+                <p>Barrage Landscape</p>
+            </a>
+
+        </div>
+
+        <p style="margin-top:20px;font-size:.9rem;">
+            Image Sources:
+            <a href="https://commons.wikimedia.org/wiki/Category:Prakasam_Barrage"
+               target="_blank" rel="noopener noreferrer">
+                Wikimedia Commons – Prakasam Barrage
+            </a>.
+            Retain photographer credits and applicable licences.
+        </p>
+    </section>
+
+    <section class="section map-section" id="map">
+        <div class="section-heading">
+            <span>Find your destination</span>
+            <h2>Map and Navigation</h2>
+            <p>Locate Prakasam Barrage and plan your journey.</p>
+        </div>
+
+        <div class="map-container">
+            <iframe
+                src="https://maps.google.com/maps?q=Prakasam%20Barrage%2C%20Vijayawada&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map showing Prakasam Barrage">
+            </iframe>
+        </div>
+
+        <div style="text-align:center;">
+            <a href="https://www.google.com/maps/search/?api=1&query=Prakasam+Barrage+Vijayawada"
+               target="_blank" rel="noopener noreferrer"
+               class="map-button">
+                Open in Google Maps ↗
+            </a>
+        </div>
+    </section>
+
+    <a href="ntr.html" class="back-link">
+        ← Back to N.T.R District
+    </a>
+
+    <footer class="footer">
+        <p>Explore Andhra Pradesh | Discover Nature, Culture and Heritage</p>
+        <p>© 2026 AP Explorer</p>
+    </footer>
+
+</body>
+</html>

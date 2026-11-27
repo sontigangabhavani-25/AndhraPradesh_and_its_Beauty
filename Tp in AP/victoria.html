@@ -1,0 +1,278 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Victoria Museum | AP Explorer</title>
+    <link rel="stylesheet" href="place_details.css">
+
+    <style>
+        :root {
+            --forest: #55351f;
+            --leaf: #8c6240;
+            --sage: #eadcc9;
+            --cream: #fbf6ed;
+            --brown: #a66b32;
+            --gold: #d6ad62;
+            --white: #ffffff;
+        }
+
+        body { background: #fbf6ed; color: #40352b; }
+
+        .hero {
+            background:
+            linear-gradient(rgba(35,20,10,.48),rgba(35,20,10,.72)),
+            url("https://commons.wikimedia.org/wiki/Special:FilePath/Bapu%20MUSEUM%20.jpg")
+            center/cover no-repeat;
+        }
+
+        .travel-section, .map-section { background: #eadcc9; }
+        .info-card { border-left-color: #8c6240; }
+        .nearby-card { border-left-color: #d6ad62; }
+
+        .section-heading h2,
+        .about-text h3,
+        .gallery-item p { color: #55351f; }
+
+        .section-heading span { color: #a66b32; }
+        .hero-tag, .hero-button { background: #d6ad62; color: #55351f; }
+        .map-button { background: #55351f; }
+        .map-button:hover { background: #8c6240; }
+        .footer { background: #55351f; }
+        .about-image { border: 4px solid #eadcc9; }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a href="prodemo.html" class="logo">AP EXPLORER</a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#travel">Travel Guide</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#map">Map</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <span class="hero-tag">Explore the Heritage of Vijayawada</span>
+            <h1>Welcome to Victoria Museum</h1>
+            <p>
+                Discover historical artefacts, ancient sculptures,
+                artistic collections and the architectural heritage
+                of Vijayawada.
+            </p>
+            <a href="#about" class="hero-button">Explore the Museum</a>
+        </div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="section-heading">
+            <span>History and culture</span>
+            <h2>About Victoria Museum</h2>
+            <p>A treasure house of history and archaeological heritage</p>
+        </div>
+
+        <div class="about-container">
+            <img
+                src="https://commons.wikimedia.org/wiki/Special:FilePath/Bapu%20museum.jpg"
+                alt="Bapu Museum heritage building Vijayawada"
+                class="about-image"
+                loading="lazy">
+
+            <div class="about-text">
+                <h3>A Treasure House of History</h3>
+
+                <p>
+                    The Victoria Jubilee Museum, now commonly
+                    known as Bapu Museum, is a famous heritage
+                    museum located in Vijayawada, Andhra Pradesh.
+                    The museum building is associated with the
+                    1887 Golden Jubilee celebrations of Queen Victoria.
+                </p>
+
+                <p>
+                    The museum was established as an archaeological
+                    museum in 1962. It preserves important
+                    historical and cultural objects that represent
+                    the artistic traditions and heritage of the region.
+                </p>
+
+                <p>
+                    Its collections include stone and bronze
+                    sculptures, paintings, metal objects,
+                    ceramics, wooden carvings and prehistoric
+                    artefacts. It is an interesting destination
+                    for students, history enthusiasts and visitors
+                    interested in Indian art and culture.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section travel-section" id="travel">
+        <div class="section-heading">
+            <span>Plan your heritage visit</span>
+            <h2>Travel Guide</h2>
+            <p>Everything you need to know before visiting the museum</p>
+        </div>
+
+        <div class="travel-grid">
+
+            <div class="info-card">
+                <div class="info-icon">📍</div>
+                <h3>Location</h3>
+                <p>
+                    Bapu Museum (Victoria Jubilee Museum),
+                    Vijayawada, NTR District,
+                    Andhra Pradesh, India.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🌤️</div>
+                <h3>Best Time to Visit</h3>
+                <p>
+                    October to February is generally pleasant
+                    for exploring Vijayawada and its historical
+                    attractions. Confirm the museum's current
+                    visitor status before travelling.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🚆</div>
+                <h3>Nearest Railway Station</h3>
+                <p>
+                    Vijayawada Junction (BZA). Local transport
+                    is available to reach the museum area.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🚌</div>
+                <h3>How to Reach</h3>
+                <ul>
+                    <li>By Train: Reach Vijayawada Junction.</li>
+                    <li>By Road: City buses, taxis and auto-rickshaws are available.</li>
+                    <li>By Air: Reach Vijayawada International Airport and continue by road.</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <div class="info-icon">🕒</div>
+                <h3>Visiting Timings</h3>
+                <p>
+                    Museum opening timings and visitor access
+                    may change. The museum has been reported
+                    closed for repairs in some listings.
+                    Contact the museum or the Department of
+                    Archaeology and Museums before visiting.
+                </p>
+            </div>
+
+            <div class="info-card nearby-card">
+                <div class="info-icon">🏛️</div>
+                <h3>Nearby Attractions</h3>
+                <ul>
+                    <li>Prakasam Barrage</li>
+                    <li>Gandhi Hill</li>
+                    <li>Kanaka Durga Temple</li>
+                    <li>Moghalrajpuram Caves</li>
+                    <li>Bhavani Island</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="section gallery-section" id="gallery">
+        <div class="section-heading">
+            <span>Explore through pictures</span>
+            <h2>Victoria Museum Photo Gallery</h2>
+            <p>Heritage architecture and historical collections</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/Bapu%20MUSEUM%20.jpg"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Bapu%20MUSEUM%20.jpg"
+                    alt="Bapu Museum heritage building"
+                    loading="lazy">
+                <p>Museum Heritage Building</p>
+            </a>
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/Bapu%20Museum%20%289%29.jpg"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/Bapu%20Museum%20%289%29.jpg"
+                    alt="Sculpture collection at Bapu Museum"
+                    loading="lazy">
+                <p>Historical Sculpture Collection</p>
+            </a>
+
+            <a class="gallery-item"
+               href="https://commons.wikimedia.org/wiki/Special:FilePath/2nd%20Century%20CE%20Buddhist%20stupa%20slab%20fragment%20at%20Bapu%20Museum%20in%20Vijayawada.jpg"
+               target="_blank" rel="noopener noreferrer">
+                <img
+                    src="https://commons.wikimedia.org/wiki/Special:FilePath/2nd%20Century%20CE%20Buddhist%20stupa%20slab%20fragment%20at%20Bapu%20Museum%20in%20Vijayawada.jpg"
+                    alt="Ancient Buddhist stupa slab fragment"
+                    loading="lazy">
+                <p>Ancient Buddhist Artefact</p>
+            </a>
+
+        </div>
+
+        <p style="margin-top:20px;font-size:.9rem;">
+            Image Sources:
+            <a href="https://commons.wikimedia.org/wiki/Category:Bapu_Museum"
+               target="_blank" rel="noopener noreferrer">
+                Wikimedia Commons – Bapu Museum
+            </a>.
+            Retain photographer credits and applicable licences.
+        </p>
+    </section>
+
+    <section class="section map-section" id="map">
+        <div class="section-heading">
+            <span>Find your destination</span>
+            <h2>Map and Navigation</h2>
+            <p>Locate Victoria Museum and plan your visit.</p>
+        </div>
+
+        <div class="map-container">
+            <iframe
+                src="https://maps.google.com/maps?q=Bapu%20Museum%2C%20Vijayawada&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+                title="Map showing Bapu Museum">
+            </iframe>
+        </div>
+
+        <div style="text-align:center;">
+            <a href="https://www.google.com/maps/search/?api=1&query=Bapu+Museum+Vijayawada"
+               target="_blank" rel="noopener noreferrer"
+               class="map-button">
+                Open in Google Maps ↗
+            </a>
+        </div>
+    </section>
+
+    <a href="ntr.html" class="back-link">
+        ← Back to N.T.R District
+    </a>
+
+    <footer class="footer">
+        <p>Explore Andhra Pradesh | Discover Nature, Culture and Heritage</p>
+        <p>© 2026 AP Explorer</p>
+    </footer>
+
+</body>
+</html>
